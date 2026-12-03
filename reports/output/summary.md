@@ -2,11 +2,11 @@
 
 | Strategy | Ann. Return | Ann. Vol | Sharpe | Max DD | Excess Ret | Info Ratio |
 |---|---:|---:|---:|---:|---:|---:|
-| Momentum | 25.75% | 24.61% | 0.89 | -28.96% | 14.61% | 0.80 |
-| Mean Reversion | 16.24% | 23.92% | 0.58 | -28.84% | 5.10% | 0.39 |
-| Low Volatility | 5.87% | 12.63% | 0.20 | -18.43% | -5.27% | -0.37 |
-| Value | 16.09% | 20.05% | 0.64 | -23.87% | 4.95% | 0.37 |
-| Combined (all 4) | 17.36% | 16.11% | 0.83 | -22.41% | 6.22% | 0.46 |
-| SPY (benchmark) | 11.18% | 17.32% | 0.47 | -24.50% | - | - |
+| Momentum | 26.33% | 24.63% | 0.91 | -28.96% | 15.04% | 0.82 |
+| Mean Reversion | 15.85% | 23.91% | 0.57 | -28.84% | 4.56% | 0.34 |
+| Low Volatility | 5.52% | 12.64% | 0.17 | -18.43% | -5.77% | -0.41 |
+| Value | 15.62% | 20.05% | 0.62 | -23.87% | 4.33% | 0.32 |
+| Combined (all 4) | 16.93% | 16.12% | 0.80 | -22.41% | 5.64% | 0.41 |
+| SPY (benchmark) | 11.34% | 17.31% | 0.48 | -24.50% | - | - |
 
 See docs/decisions.md for methodology, assumptions, and known limitations (survivorship bias, point-in-time Value signal construction, sample size).
